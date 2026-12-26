@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tablelift"
+version = "0.1.0"
+description = "Pull tables out of PDFs, scans included, on your own computer"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+  "flask>=3", "waitress>=3", "numpy", "pypdfium2>=4.30", "pdfplumber>=0.11",
+  "onnxruntime>=1.17", "rapidocr>=3.4", "img2table>=2.0,<3", "xlsxwriter>=3.0.6",
+]
+
+[project.scripts]
+tablelift = "tablelift.__main__:main"
+
+[tool.setuptools]
+packages = ["tablelift"]
+
+[tool.setuptools.package-data]
+tablelift = ["model/*", "static/*"]

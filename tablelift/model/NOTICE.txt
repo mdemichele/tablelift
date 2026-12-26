@@ -1,0 +1,3 @@
+slanet.onnx is the English SLANet table-structure model (en_ppstructure_mobile_v2) from PaddleOCR,
+Copyright (c) PaddlePaddle Authors, converted to ONNX and distributed by RapidAI in rapid-table 0.0.8.
+Licensed under the Apache License 2.0 (see LICENSE-Apache-2.0.txt). Unmodified.
